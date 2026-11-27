@@ -5,7 +5,7 @@ const About: React.FC = () => {
     { label: 'Full Name', value: 'Sagor Ahmed' },
     { label: 'City', value: 'Rangpur, Bangladesh' },
     { label: 'Age', value: '20 Years Old' },
-    { label: 'Email', value: 'bdsagordm@gmail.com' },
+    { label: 'Email', value: 'AQ.Ab8RN6IAx6iSRMsEskFhrn1Dlp29aDoPHJCx_Nis7-1IXFhMFA' },
     { label: 'Nationality', value: 'Bangladeshi' },
     { label: 'Specialization', value: 'YouTube Promotion & SEO' },
   ];
